@@ -16,6 +16,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 84px;
+  overflow-x: clip;
 }
 
 *,
@@ -30,14 +31,9 @@ body {
   background-color: var(--bg-page);
   color: var(--text-main);
   line-height: 1.6;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
-header {
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  background-color: #ffffff; /* au rangi ya asili ya header yako */
-}
+
 body[dir="rtl"] {
   font-family: 'Cairo', 'Outfit', sans-serif;
 }
@@ -85,7 +81,6 @@ a {
   align-items: center;
   justify-content: space-between;
   gap: 14px;
-  position: relative;
 }
 
 .brand-link {
@@ -620,7 +615,7 @@ a {
     align-items: stretch;
     padding: 14px 16px;
     gap: 6px;
-    z-index: 99;
+    z-index: 1001;
   }
 
   .main-nav.open {
@@ -735,7 +730,7 @@ a {
 html,
 body {
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 .header-inner,
