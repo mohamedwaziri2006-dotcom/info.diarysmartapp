@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Diary Smart — Smart journaling, tasks, world-wide expenses, goals, and offline PWA.">
+  <title>Diary Smart</title>
+  <link rel="icon" type="image/png" href="icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-link">
+        <img src="icon-192.png" alt="Diary Smart" class="brand-logo">
+        <span class="brand-name">Diary Smart</span>
+      </a>
+
+      <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav id="mainNav" class="main-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link" data-i18n="nav_home">Home</a>
+        <a href="#about" class="nav-link" data-i18n="nav_about">About</a>
+        <a href="#get-app" class="nav-link" data-i18n="nav_get_app">Get App</a>
+        <a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="lang-switcher" role="group" aria-label="Language Switcher">
+        <button type="button" class="lang-btn active" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="sw">SW</button>
+        <button type="button" class="lang-btn" data-lang="ar">AR</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Body -->
+  <main class="site-main">
+
+    <!-- Home / Hero -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title" data-i18n="hero_title">Your Life, Organized Smarter.</h1>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            One simple place for your daily diary, tasks, world-wide expenses, and personal goals — ready on web and mobile.
+          </p>
+          <div class="hero-actions">
+            <a href="#get-app" class="btn btn-primary" data-i18n="cta_get_app">Get App</a>
+            <a href="#about" class="btn btn-outline" data-i18n="cta_learn_more">Learn More</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img src="diary-preview.png" alt="Diary Smart Preview" class="hero-image">
+        </div>
+      </div>
+    </section>
+
+    <!-- About (Features, Screenshots, Video & Owner/Developer) -->
+    <section id="about" class="section-block section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="about_title">About Diary Smart</h2>
+          <p class="section-desc" data-i18n="about_desc">
+            Designed to keep daily notes, tasks, and multi-currency money tracking clear without clutter.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-box">
+            <div class="feature-icon"><i class="fa-solid fa-book-open"></i></div>
+            <h3 class="feature-heading" data-i18n="feat_diary">Smart Diary</h3>
+            <p class="feature-copy" data-i18n="feat_diary_desc">Write daily entries, track mood and priority, and stay consistent.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-icon"><i class="fa-solid fa-list-check"></i></div>
+            <h3 class="feature-heading" data-i18n="feat_tasks">Tasks & Goals</h3>
+            <p class="feature-copy" data-i18n="feat_tasks_desc">Organize daily, weekly, and monthly tasks alongside your goals.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-icon"><i class="fa-solid fa-earth-americas"></i></div>
+            <h3 class="feature-heading" data-i18n="feat_expenses">World-Wide Expenses</h3>
+            <p class="feature-copy" data-i18n="feat_expenses_desc">Track income and spending in global currencies with monthly reports.</p>
+          </div>
+        </div>
+
+        <div class="media-showcase">
+          <div class="media-card">
+            <img src="expense-preview.png" alt="World-Wide Expense Tracker" class="showcase-img">
+            <p class="media-caption" data-i18n="img_caption">World-wide currency selection, summaries, monthly report, and chart.</p>
+          </div>
+
+          <div class="media-card">
+            <video class="showcase-video" controls preload="metadata" poster="assets/diary-preview.png">
+              <source src="demo.mp4" type="video/mp4">
+              <span data-i18n="video_fallback">Your browser does not support video playback.</span>
+            </video>
+            <p class="media-caption" data-i18n="video_caption">Quick walkthrough: how to use Diary Smart on web and mobile.</p>
+          </div>
+        </div>
+        <!-- Owner & Developer -->
+        <div class="founder-showcase">
+          <div class="founder-photo-wrap">
+            <img src="ownner.png" alt="Mohamed Mohamed — Owner & Developer" class="founder-photo">
+            <div class="founder-badge-card">
+              <strong class="founder-badge-name" data-i18n="owner_name">MOHAMED MOHAMED</strong>
+              <span class="founder-badge-role" data-i18n="owner_role_label">Owner &amp; Developer</span>
+            </div>
+          </div>
+
+          <div class="founder-story-card">
+            <span class="founder-kicker" data-i18n="owner_kicker">Owner &amp; Developer Story</span>
+
+            <p class="founder-paragraph" data-i18n="owner_p1">
+              Diary Smart was born from a practical everyday need: having one reliable place to record daily reflections, organize daily, weekly, and monthly tasks, track goals, and monitor income and expenses without jumping across scattered tools. Many people lose important ideas, miss deadlines, or lose track of daily spending simply because their notes, reminders, and finances are disconnected.
+            </p>
+
+            <p class="founder-paragraph" data-i18n="owner_p2">
+              Building this app has been a full-stack PWA journey spanning journaling, tasks, multi-language support (EN, SW, AR), cloud backend and database integration, reminders and push notifications, global currency expense tracking, clean external code, a custom domain, and a dedicated website built with care.
+            </p>
+
+            <p class="founder-paragraph" data-i18n="owner_p3">
+              For the user, Diary Smart is built to bring calm structure and clarity to busy days—helping you remember what matters, stay on top of commitments, see where your money goes across currencies, and work smoothly whether online or on the go.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get App -->
+    <section id="get-app" class="section-block">
+      <div class="container">
+        <div class="get-app-box">
+          <div class="get-app-text">
+            <h2 class="section-title" data-i18n="get_app_title">Get Diary Smart</h2>
+            <p class="section-desc" data-i18n="get_app_desc">
+              Launch Diary Smart directly in your browser or install it on your phone or computer home screen for fast access.
+            </p>
+          </div>
+          <div class="get-app-actions">
+            <a href="https://www.diarysmartapp.com" class="btn btn-primary" target="_blank" rel="noopener noreferrer" data-i18n="launch_web_app">Launch Web App</a>
+            <a href="https://www.diarysmartapp.com/diary.html" class="btn btn-outline" data-i18n="open_workspace">Open Workspace</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section-block section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="contact_title">Contact Us</h2>
+          <p class="section-desc" data-i18n="contact_desc">Reach out for support, feedback, or updates through our official channels.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-icon-wrap" aria-hidden="true">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label" data-i18n="email_label">Email</span>
+              <a href="mailto:diarysmartapp@gmail.com" class="contact-value">diarysmartapp@gmail.com</a>
+            </div>
+            <button type="button" id="copyEmailBtn" class="btn-copy" data-email="diarysmartapp@gmail.com" data-i18n="copy_btn">Copy</button>
+          </div>
+
+          <a href="https://www.instagram.com/diarysmartapp/" target="_blank" rel="noopener noreferrer" class="contact-card contact-card-link">
+            <div class="contact-icon-wrap contact-icon-ig" aria-hidden="true">
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">Instagram</span>
+              <span class="contact-value">@diarysmartapp</span>
+            </div>
+            <span class="contact-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+        </div>
+        <p id="copyFeedback" class="copy-feedback" aria-live="polite"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Diary Smart</strong>
+        <span data-i18n="footer_tagline">Your Life, Organized Smarter.</span>
+      </div>
+
+      <div class="footer-social">
+        <a href="mailto:diarysmartapp@gmail.com" aria-label="Email diarysmartapp@gmail.com" class="footer-icon-link">
+          <i class="fa-solid fa-envelope"></i>
+          <span>diarysmartapp@gmail.com</span>
+        </a>
+        <a href="https://www.instagram.com/diarysmartapp/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @diarysmartapp" class="footer-icon-link">
+          <i class="fa-brands fa-instagram"></i>
+          <span>@diarysmartapp</span>
+        </a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p data-i18n="footer_rights">© 2026 Diary Smart. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
